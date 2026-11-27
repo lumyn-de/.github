@@ -1,4 +1,7 @@
-# lumyn_
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dunkel.png">
+  <img src="assets/banner-hell.png" alt="lumyn_ – Softwareentwicklung · lumyn.de" width="100%">
+</picture>
 
 **Weniger ~~Meetings~~. Mehr Software.**
 
